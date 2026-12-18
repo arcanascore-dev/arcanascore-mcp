@@ -1,0 +1,2493 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-17",
+  "starsCapturedAt": "2026-12-09",
+  "definition": "ArcanaScore = the number of verifiable checks a tool passes, out of a category-specific checklist. It scores transparency and correctness — never predictive accuracy.",
+  "homepageUrl": "https://arcanascore.com",
+  "skillsUrl": "https://arcanascore.com/skills",
+  "methodologyUrl": "https://arcanascore.com/methodology",
+  "llmsFullUrl": "https://arcanascore.com/llms-full.txt",
+  "awesomeRepoUrl": "https://github.com/arcanascore/awesome-astrology-skills",
+  "sites": [
+    {
+      "slug": "ba-zi-ai",
+      "name": "Ba-Zi.ai",
+      "hostname": "ba-zi.ai",
+      "category": "BaZi & Four Pillars",
+      "ownership": "first-party",
+      "parentCompany": "ArcanaScore Founding Team (Disclosed First-Party)",
+      "corporateGroupNote": "Built and operated by the ArcanaScore founding team. Excluded from independent /ranking/* leaderboards to avoid self-ranking bias.",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free natal chart + one-time report credits",
+      "aiMode": "AI-Native",
+      "lastVerified": "2026-12-08",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Passes boundary test cases",
+        "status": "undisclosed",
+        "evidence": "First-party product — independent third-party audit required before claiming independent benchmark pass."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Computes exact astronomical 24 Jieqi boundaries for Year/Month Pillars."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "pass",
+          "evidence": "Supports city longitude lookup and True Solar Time correction."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "pass",
+          "evidence": "Documents and handles Early/Late Zi (23:00–00:59) hour transitions."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "States classical Four Pillars + Ten Gods + 10-year Da Yun framework."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "undisclosed",
+          "evidence": "First-party product — independent third-party audit required before claiming independent benchmark pass."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Free basic Four Pillars calculation available directly in browser."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free chart vs. paid deep report packs listed clearly upfront."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes web privacy policy covering birth-data processing."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/ba-zi-ai"
+    },
+    {
+      "slug": "qimenmind",
+      "name": "QimenMind",
+      "hostname": "qimenmind.com",
+      "category": "Qimen Dunjia",
+      "ownership": "first-party",
+      "parentCompany": "ArcanaScore Founding Team (Disclosed First-Party)",
+      "corporateGroupNote": "Built and operated by the ArcanaScore founding team. Excluded from independent /ranking/* leaderboards to avoid self-ranking bias.",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free Qimen chart plotter + Pro AI reading credits",
+      "aiMode": "AI-Native",
+      "lastVerified": "2026-12-06",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Passes boundary test cases",
+        "status": "undisclosed",
+        "evidence": "First-party product — excluded from independent benchmark ranking for neutrality."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Computes exact solar-term Ju transitions for Yin/Yang Dun plates."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "pass",
+          "evidence": "Adjusts plotting timestamp for birthplace/query longitude."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "pass",
+          "evidence": "Handles Zi-hour plate transitions consistently in deterministic plotter."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "Discloses classical Chai Bu Qimen Dunjia plotting methodology."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "undisclosed",
+          "evidence": "First-party product — excluded from independent benchmark ranking for neutrality."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Instant 9-Palace plate plotting available before creating a paid plan."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free plate plotting vs. paid AI timing credits shown upfront."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes web privacy terms covering query and account data."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/qimenmind"
+    },
+    {
+      "slug": "kasamba",
+      "name": "Kasamba",
+      "hostname": "kasamba.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Ingenio, LLC (Alpine Investors)",
+      "corporateGroupNote": "Owned by Ingenio, LLC (acquired from LivePerson in March 2023) — the same corporate parent that operates Keen, Purple Garden, Horoscope.com, and Astrology.com.",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "3 free intro mins, then $1.99–$30+/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-04",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Advisor vetting disclosed",
+        "status": "undisclosed",
+        "evidence": "Open marketplace structure; no public acceptance-rate or multi-stage testing criteria disclosed."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Per-minute rate ($1.99–$30+/min) is displayed on each advisor card before chat."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "States 3 free minutes with a new advisor + intro discount before regular rate kicks in."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes Best Match Guarantee (up to $50 credit on first reading with a new advisor)."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "Open marketplace structure; no public acceptance-rate or multi-stage testing criteria disclosed."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Terms identify Kasamba Inc. / Ingenio corporate group."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Pay-per-minute balance model with no mandatory recurring subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Privacy policy documents data access and account deletion requests."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "General user guidelines exist, but strict enforcement on high-ticket spiritual upsells is not audited publicly."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/kasamba",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/kasamba"
+    },
+    {
+      "slug": "keen",
+      "name": "Keen",
+      "hostname": "keen.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Ingenio, LLC (Alpine Investors)",
+      "corporateGroupNote": "Flagship marketplace of Ingenio, LLC — shares corporate parent ownership with Kasamba, Purple Garden, Horoscope.com, and Astrology.com.",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "5 mins for $1 intro, then $1.99–$19.99/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-03",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Advisor vetting disclosed",
+        "status": "undisclosed",
+        "evidence": "Advisor self-signup marketplace; relies primarily on user star reviews rather than disclosed screening."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Displays exact per-minute pricing ($1.99–$15+/min) on advisor listings prior to calling."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "New-member 5 minutes for $1 promo terms and post-promo rate are stated before checkout."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes Satisfaction Guarantee offering up to $25 credit within 72 hours."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "Advisor self-signup marketplace; relies primarily on user star reviews rather than disclosed screening."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Footer and terms explicitly identify Ingenio, LLC."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Prepaid balance / pay-per-minute billing without hidden recurring subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "CCPA/privacy portal allows account closure and data deletion requests."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "Terms prohibit fraud, though independent spell/upsell policing details are not published."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/keen",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/keen"
+    },
+    {
+      "slug": "psychicoz",
+      "name": "PsychicOz",
+      "hostname": "psychicoz.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "PsychicOz Inc.",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "Intro from $0.99/min, standard $2.99–$8.99/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-02",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Parent company disclosed",
+        "status": "undisclosed",
+        "evidence": "Operates under PsychicOz brand with limited corporate parent disclosure."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Per-minute pricing ($2.99–$8.99/min) and package tiers are displayed upfront."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "Introductory 10/15-minute packages clearly list discounted and regular pricing."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes satisfaction guarantee credit policy for first-time readings."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "pass",
+          "evidence": "Documents multi-step application and test-reading screening for listed advisors."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "undisclosed",
+          "evidence": "Operates under PsychicOz brand with limited corporate parent disclosure."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Package and pay-per-minute model without forced recurring subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Privacy policy includes email/support process for account data removal."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "General entertainment terms present, without a dedicated anti-curse-upsell charter."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/psychicoz"
+    },
+    {
+      "slug": "everclear",
+      "name": "Everclear",
+      "hostname": "everclear.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Everclear Entertainment, LLC",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "3 free intro mins, then $3.99–$9.99+/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-05",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Per-minute advisor rates are clearly displayed prior to starting a call or chat."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "Free intro minutes and standard per-minute continuation terms are clearly stated."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes customer satisfaction policy with support-reviewed credit adjustments."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "pass",
+          "evidence": "Publicly details selective advisor screening and interview onboarding process."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Terms of service identify Everclear Entertainment, LLC as an independent operating company separate from Ingenio marketplaces."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Pay-per-minute sessions with upfront credit balance control and no mandatory subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Provides documented privacy controls and account deletion workflow."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "pass",
+          "evidence": "Explicitly publishes modern ethics standards banning fear-based manipulation and spell upsells."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/everclear"
+    },
+    {
+      "slug": "california-psychics",
+      "name": "California Psychics",
+      "hostname": "californiapsychics.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Outlook Amusements, Inc.",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "Intro from $1/min, tiered $4–$15/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-07",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Three standardized pricing tiers (Popular, Preferred, Premium) shown upfront."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "Introductory 20-minute pack rates ($1/$2/$4 per min) and post-pack tier pricing are explicit."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes written Satisfaction Guarantee granting credit on last paid reading if unsatisfied."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "pass",
+          "evidence": "Publicly documents multi-stage screening process (reports accepting ~2% of applicants)."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Terms of Use identify Outlook Amusements, Inc. (dba California Psychics), independent from Ingenio / Kasamba / Keen / Purple Garden."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Session/package billing without silent recurring subscription traps."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Privacy policy includes CCPA/CPRA self-serve deletion and opt-out request links."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "pass",
+          "evidence": "Advisor guidelines strictly prohibit curse claims, medical advice, or off-platform spell sales."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/california-psychics"
+    },
+    {
+      "slug": "purple-garden",
+      "name": "Purple Garden",
+      "hostname": "purplegarden.co",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Ingenio, LLC (Alpine Investors)",
+      "corporateGroupNote": "Operated by Barges Technologies, Inc. within the Ingenio, LLC corporate portfolio — sharing parent ownership with Kasamba, Keen, Purple Ocean, and Horoscope.com.",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "From ~$0.99/min + $0.19–$0.39/min connection fee",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-12",
+      "checksPassed": 4,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Price shown before chat",
+        "status": "undisclosed",
+        "evidence": "Advisor-set base rates appear on profiles, but separate documented connection fees ($0.19 chat / $0.29 voice / $0.39 video per billed minute) apply outside the headline advisor rate."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "undisclosed",
+          "evidence": "Advisor-set base rates appear on profiles, but separate documented connection fees ($0.19 chat / $0.29 voice / $0.39 video per billed minute) apply outside the headline advisor rate."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "undisclosed",
+          "evidence": "No fixed universal free-minutes trial is published; welcome promotional credits vary by campaign."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes support-ticket refund review process (typically within 3 days) and automatic return of unused credits on failed or dropped connections."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "No public quantitative acceptance-rate or multi-stage advisor testing rubric is disclosed."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Privacy and legal pages identify operating entity Barges Technologies, Inc. (part of the Ingenio portfolio)."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Prepaid credit wallet and pay-per-minute sessions with no mandatory recurring monthly subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Privacy policy documents user data rights and deletion requests (including GDPR procedures)."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "Publishes entertainment-only terms (18+) without an independently audited anti-curse-upsell charter."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/purple-garden",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/purple-garden"
+    },
+    {
+      "slug": "mysticsense",
+      "name": "MysticSense",
+      "hostname": "mysticsense.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "Syncspert LTD (Independent)",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "$10 min deposit + 5-min post-reading credit; $0.99–$10.99/min",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-12",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Advisor vetting disclosed",
+        "status": "undisclosed",
+        "evidence": "States advisors are screened by Syncspert without publishing quantitative acceptance rates or test-reading rubrics."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Advisor-set per-minute rates ($0.99–$10.99+/min) are shown on each profile before starting a reading."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "Published FAQ and terms explain the $10 minimum deposit requirement and post-reading 5-minute credit-back cap ($10 on $10 deposit, up to $15 on $15+ deposit)."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Publishes a Refund Policy covering service dissatisfaction, billing issues, and technical glitches via support review."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "States advisors are screened by Syncspert without publishing quantitative acceptance rates or test-reading rubrics."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "App Store listing and platform policies identify Syncspert Limited as the independent operating entity."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Prepaid balance pay-per-minute billing with no recurring subscription fees."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Privacy Policy provides DSAR forms and California privacy data-deletion procedures."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "Publishes User Terms and Psychics' Terms without a dedicated audited anti-curse-upsell charter."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/mysticsense",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/mysticsense"
+    },
+    {
+      "slug": "oranum",
+      "name": "Oranum",
+      "hostname": "oranum.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "JWS Americas S.à r.l. & JWS International S.à r.l.",
+      "corporateGroupNote": "Operated from Senningerberg, Grand Duchy of Luxembourg (Docler Holding group) — independent from Ingenio, LLC (Kasamba, Keen, Purple Garden).",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "Free public live streams + ~1.99–9.99+ credits/min private",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-14",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Intro billing clear",
+        "status": "fail",
+        "evidence": "Free public streams are clear, but virtual credit-to-USD conversion and promotional credit expiry windows obscure exact dollar per-minute costs."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Per-minute virtual credit rate is shown on advisor profiles prior to starting a private video or audio reading."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "fail",
+          "evidence": "Free public streams are clear, but virtual credit-to-USD conversion and promotional credit expiry windows obscure exact dollar per-minute costs."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Published Terms & Conditions state spent credits are non-refundable for subjective dissatisfaction while providing support review for platform technical drops."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "Does not publish an audited advisor acceptance percentage or written screening rubric."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Live Terms & Conditions footer explicitly names JWS Americas S.à r.l. and JWS International S.à r.l. with Luxembourg registered address."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "pass",
+          "evidence": "Uses prepaid virtual credit packs with no mandatory recurring monthly subscription."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Publishes EU GDPR and CCPA Privacy Policy with named Luxembourg database administrator (help@jwsbill.com)."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "pass",
+          "evidence": "Publishes Terms, Community Guidelines, and reporting controls prohibiting abusive or manipulative broadcaster conduct."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/oranum",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/oranum"
+    },
+    {
+      "slug": "asknow",
+      "name": "AskNow",
+      "hostname": "asknow.com",
+      "category": "Live Psychic & Readings",
+      "ownership": "third-party",
+      "parentCompany": "AskNow.com (Independent US Network)",
+      "corporateGroupNote": "Governed by Florida law under AskNow's Terms & Conditions (effective Oct 1, 2023) — independent from Ingenio, LLC (Kasamba, Keen, Purple Garden).",
+      "pricingModel": "Pay-Per-Minute",
+      "pricingSummary": "Paid intro packs ($30–$40) + 5 free Elite/Master min; up to $14/min+",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-14",
+      "checksPassed": 5,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "No auto-renew trap",
+        "status": "fail",
+        "evidence": "Offers an optional recurring Monthly Club Program alongside prepaid packs, and Terms state account cancellation forfeits unused pre-paid minutes."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Displays Top Rated, Elite, or Master tier and regular per-minute rate (up to $14.00/min on Master profiles) before dialing or chatting."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "pass",
+          "evidence": "Discloses '*For new customers with the purchase of an introductory package' and plays an audio tone/prompt before regular rates take effect."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "pass",
+          "evidence": "Published 72-hour Satisfaction Guarantee covers up to the initial 10 minutes (credit or refund) and discloses a $36/1-month cap on club money-back offers."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "Groups advisors into Top Rated, Elite, and Master tiers without publishing an audited acceptance rate or testing methodology."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "undisclosed",
+          "evidence": "Live /terms references AskNow / AskNow.com under Florida law without prominently disclosing an underlying parent LLC in the Terms header."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "fail",
+          "evidence": "Offers an optional recurring Monthly Club Program alongside prepaid packs, and Terms state account cancellation forfeits unused pre-paid minutes."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Publishes dedicated /privacy policy and 24/7 customer care contact (1-800-227-5669) for account and billing inquiries."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "pass",
+          "evidence": "Terms & Conditions explicitly state services are 18+ for entertainment purposes only and enforce conduct standards."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/asknow",
+      "legitCheckUrl": "https://arcanascore.com/legit-check/asknow"
+    },
+    {
+      "slug": "nebula",
+      "name": "Nebula",
+      "hostname": "asknebula.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "OBRIO / Genesis Tech",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Subscription app + live advisor credit packs",
+      "aiMode": "AI-Assisted",
+      "lastVerified": "2026-12-01",
+      "checksPassed": 3,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Intro billing clear",
+        "status": "fail",
+        "evidence": "Web quiz onboarding frequently converts low-cost trial offers into higher recurring subscription charges unless cancelled."
+      },
+      "checks": [
+        {
+          "shortLabel": "Price shown before chat",
+          "status": "pass",
+          "evidence": "Credit packs and chat advisor minute/credit costs are shown inside the advisor tab."
+        },
+        {
+          "shortLabel": "Intro billing clear",
+          "status": "fail",
+          "evidence": "Web quiz onboarding frequently converts low-cost trial offers into higher recurring subscription charges unless cancelled."
+        },
+        {
+          "shortLabel": "Written refund policy",
+          "status": "fail",
+          "evidence": "Strict limited refund terms on digital subscriptions and consumed chat credits."
+        },
+        {
+          "shortLabel": "Advisor vetting disclosed",
+          "status": "undisclosed",
+          "evidence": "Limited public detail on live chat advisor testing or acceptance criteria."
+        },
+        {
+          "shortLabel": "Parent company disclosed",
+          "status": "pass",
+          "evidence": "Legal terms identify OBRIO Limited as operating entity."
+        },
+        {
+          "shortLabel": "No auto-renew trap",
+          "status": "fail",
+          "evidence": "Web trial funnel defaults to auto-renewing subscription plans (frequent user complaint on review platforms)."
+        },
+        {
+          "shortLabel": "Account deletion available",
+          "status": "pass",
+          "evidence": "Provides in-app and support-based account deletion request paths."
+        },
+        {
+          "shortLabel": "Anti-fear upsell policy",
+          "status": "undisclosed",
+          "evidence": "No dedicated public charter published specifically auditing advisor upsell scripts."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/nebula"
+    },
+    {
+      "slug": "co-star",
+      "name": "Co-Star",
+      "hostname": "costarastrology.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Co-Star Astrology Society",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free natal chart + paid reports ($2.99–$9.99)",
+      "aiMode": "AI-Assisted",
+      "lastVerified": "2026-12-04",
+      "checksPassed": 5,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "3+ house systems",
+        "status": "fail",
+        "evidence": "Locked to a single default house system (Porphyry) with no user house-system switcher."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Discloses NASA JPL planetary data for birth-chart coordinate calculations."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "fail",
+          "evidence": "Locked to a single default house system (Porphyry) with no user house-system switcher."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Automatically resolves timezone and historical DST from city + birth timestamp."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "fail",
+          "evidence": "Requires mobile app download and phone/account registration before viewing any chart."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "No structured PDF, SVG chart wheel, or raw degree table export."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Core daily notifications and natal list are free; paid Eros/compatibility reports are optional."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Uses standard Apple App Store / Google Play in-app billing with native cancellation."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Publishes clear privacy policy covering birth data and social friend graphs."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/co-star"
+    },
+    {
+      "slug": "chani",
+      "name": "CHANI",
+      "hostname": "chani.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "CHANI App LLC",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free chart preview + $11.99/mo ($107.99/yr)",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-06",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "3+ house systems",
+        "status": "fail",
+        "evidence": "Intentionally standardized on Whole Sign houses only (no Placidus/Equal toggle)."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Uses standard tropical Whole Sign astronomical ephemeris calculations."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "fail",
+          "evidence": "Intentionally standardized on Whole Sign houses only (no Placidus/Equal toggle)."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Automatic timezone and historical daylight saving lookup via birthplace database."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Free web birth chart generator works without creating a paid app subscription."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "No technical SVG/ephemeris table export for external research."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Clearly separates free natal chart/daily sky from ~$11.99/mo premium audio/workshops."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Standard iOS/Android store subscriptions with transparent renewal and cancellation."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Publishes detailed privacy policy and data deletion contact."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/chani"
+    },
+    {
+      "slug": "the-pattern",
+      "name": "The Pattern",
+      "hostname": "thepattern.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Pattern Inc.",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free blueprint + Go Deeper ~$14.99/mo",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-03",
+      "checksPassed": 4,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "3+ house systems",
+        "status": "fail",
+        "evidence": "Does not expose house systems or let users inspect raw natal chart wheels."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "undisclosed",
+          "evidence": "Hides underlying planets, signs, and ephemeris engine behind proprietary psychological terminology."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "fail",
+          "evidence": "Does not expose house systems or let users inspect raw natal chart wheels."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Automatically resolves birth location timezones and historical DST offsets."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "fail",
+          "evidence": "Requires mobile app install and account registration to generate patterns."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "No exportable chart wheel, transit table, or raw astronomical degrees."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Core personality patterns are free; Go Deeper subscription unlocks timing & romantic bonds."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Managed via standard Apple/Google app store subscription controls."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Publishes clear privacy and account deletion procedures in app settings."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/the-pattern"
+    },
+    {
+      "slug": "sanctuary",
+      "name": "Sanctuary",
+      "hostname": "sanctuaryworld.co",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Sanctuary Ventures",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free daily pulls + live readings from $19.99",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-02",
+      "checksPassed": 4,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "3+ house systems",
+        "status": "fail",
+        "evidence": "Does not provide multi-house-system switching for advanced chart study."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "undisclosed",
+          "evidence": "Focuses on consumer horoscopes and live readings without documenting underlying ephemeris library."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "fail",
+          "evidence": "Does not provide multi-house-system switching for advanced chart study."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Handles birthplace timezone lookup automatically during mobile onboarding."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "fail",
+          "evidence": "Requires mobile app account creation before viewing personalized chart placements."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "No chart PDF or raw planetary degree export."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Clearly separates free daily horoscopes from paid per-minute/session live reader chats."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Uses standard app-store subscription and transparent on-demand reading checkout."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Documents personal birth data and chat history privacy policy."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/sanctuary"
+    },
+    {
+      "slug": "timepassages",
+      "name": "TimePassages",
+      "hostname": "astrograph.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "AstroGraph Software",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free natal chart + Pro packs / subscription",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-05",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "No signup for chart",
+        "status": "fail",
+        "evidence": "Requires app download and account setup (free tier includes natal chart, synastry/transits paid)."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Built on Swiss Ephemeris astronomical tables by long-running AstroGraph Software."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "pass",
+          "evidence": "Supports multiple house systems (Placidus, Whole Sign, Equal, Koch, Campanus, etc.)."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Uses full ACS/TZ historical timezone and daylight saving atlas."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "fail",
+          "evidence": "Requires app download and account setup (free tier includes natal chart, synastry/transits paid)."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "pass",
+          "evidence": "Supports saving and sharing chart wheels and detailed aspect reports (desktop & mobile)."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Clearly distinguishes free natal chart from Pro add-ons and desktop licenses."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Transparent one-time unlocks and standard App Store subscription management."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Clear privacy terms published by AstroGraph Software."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/timepassages"
+    },
+    {
+      "slug": "labyrinthos",
+      "name": "Labyrinthos",
+      "hostname": "labyrinthos.co",
+      "category": "AI Tarot Readers",
+      "ownership": "third-party",
+      "parentCompany": "Labyrinthos LLC",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Generous $0 tier + Plus ~$4.99/mo",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-07",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Full 78-card deck",
+          "status": "pass",
+          "evidence": "Complete 78-card Rider-Waite-Smith system plus multiple original illustrated decks."
+        },
+        {
+          "shortLabel": "Upright & reversed toggle",
+          "status": "pass",
+          "evidence": "Supports customizable upright and reversed card orientation toggles."
+        },
+        {
+          "shortLabel": "No mandatory login",
+          "status": "pass",
+          "evidence": "Web card meaning library is accessible without login; mobile app works freely out of the box."
+        },
+        {
+          "shortLabel": "AI vs. human disclosed",
+          "status": "pass",
+          "evidence": "Human-authored tarot meanings and lessons; explicitly not misbranded as AI."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Core spreads, lessons, and journal are free; optional premium spreads clearly marked."
+        },
+        {
+          "shortLabel": "Clean ad-free reading UI",
+          "status": "pass",
+          "evidence": "Clean, ad-free reading experience without pop-up clutter."
+        },
+        {
+          "shortLabel": "Reading journal saved",
+          "status": "pass",
+          "evidence": "Built-in reading journal tracks spreads, moon phases, and card statistics over time."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes straightforward privacy and account data deletion documentation."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/labyrinthos"
+    },
+    {
+      "slug": "biddy-tarot",
+      "name": "Biddy Tarot",
+      "hostname": "biddytarot.com",
+      "category": "AI Tarot Readers",
+      "ownership": "third-party",
+      "parentCompany": "Biddy Tarot",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free 78-card library + courses from $29/mo",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-03",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Reading journal saved",
+        "status": "fail",
+        "evidence": "Primarily a static reference & training site rather than an interactive reading journal app."
+      },
+      "checks": [
+        {
+          "shortLabel": "Full 78-card deck",
+          "status": "pass",
+          "evidence": "Comprehensive 78-card Rider-Waite-Smith encyclopedia covering Major and Minor Arcana."
+        },
+        {
+          "shortLabel": "Upright & reversed toggle",
+          "status": "pass",
+          "evidence": "Dedicated upright and reversed guidance on every single card reference page."
+        },
+        {
+          "shortLabel": "No mandatory login",
+          "status": "pass",
+          "evidence": "All 78 card meaning guides are freely readable in browser with zero login required."
+        },
+        {
+          "shortLabel": "AI vs. human disclosed",
+          "status": "pass",
+          "evidence": "Explicitly human-authored educational resource founded by Brigit Esselmont."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Reference library is free; certification courses and community memberships are clearly separated."
+        },
+        {
+          "shortLabel": "Clean ad-free reading UI",
+          "status": "pass",
+          "evidence": "Clean editorial site without deceptive pop-up redirects (occasional course opt-in banners)."
+        },
+        {
+          "shortLabel": "Reading journal saved",
+          "status": "fail",
+          "evidence": "Primarily a static reference & training site rather than an interactive reading journal app."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes standard GDPR/CCPA-compliant privacy and unsubscribe policies."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/biddy-tarot"
+    },
+    {
+      "slug": "astro-seek",
+      "name": "Astro-Seek",
+      "hostname": "astro-seek.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Astro-Seek (Independent)",
+      "pricingModel": "Free",
+      "pricingSummary": "100% Free Swiss Ephemeris calculator suite",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-08",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Explicitly powered by Swiss Ephemeris with full degree, minute, and arc-second output."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "pass",
+          "evidence": "Supports 10+ house systems including Placidus, Whole Sign, Equal, Koch, Porphyry, and Regiomontanus."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Automatic historical timezone & daylight saving resolution backed by global city atlas."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Full natal, transit, synastry, solar return, and electional calculators work with zero signup."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "pass",
+          "evidence": "Downloadable chart images, copyable text aspect tables, and printable layouts."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "100% free core calculation suite with no paywall traps."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "Zero mandatory subscriptions or dark-pattern billing funnels."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Allows anonymous browser calculations without storing birth profiles unless user creates an account."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/astro-seek"
+    },
+    {
+      "slug": "astro-com",
+      "name": "Astro.com (Astrodienst)",
+      "hostname": "astro.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Astrodienst AG (Switzerland)",
+      "pricingModel": "Free",
+      "pricingSummary": "Free Swiss Ephemeris charts + optional Liz Greene PDFs",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-08",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Creator and primary maintainer of the industry-standard Swiss Ephemeris library."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "pass",
+          "evidence": "Supports 15+ house systems, sidereal ayanamsas, asteroids, and harmonic charts."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Backed by Astrodienst's benchmark international historical timezone & DST atlas."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Guest access calculates full Extended Chart Selection wheels without requiring registration."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "pass",
+          "evidence": "Generates print-grade PDF chart wheels and astronomical ephemeris tables."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Free chart engine clearly separated from optional Liz Greene / Robert Hand paid PDF reports."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "One-time report purchases and transparent optional subscriptions without trap funnels."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Swiss/GDPR-governed privacy policy with explicit guest-session and profile deletion options."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/astro-com"
+    },
+    {
+      "slug": "cafe-astrology",
+      "name": "Cafe Astrology",
+      "hostname": "cafeastrology.com",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Cafe Astrology (Independent)",
+      "pricingModel": "Free",
+      "pricingSummary": "Free long-form birth chart reports + optional PDFs",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-01",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Exportable chart data",
+        "status": "fail",
+        "evidence": "Basic HTML output only; lacks clean SVG/PDF export and has dated mobile formatting."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "pass",
+          "evidence": "Uses Swiss Ephemeris for free natal, synastry, and transit report calculators."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "pass",
+          "evidence": "Supports Placidus, Whole Sign, Equal, Koch, and additional house systems in calculator options."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Resolves historical daylight saving offsets automatically from city selector."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Generates full long-form natal reports instantly in browser with no account required."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "Basic HTML output only; lacks clean SVG/PDF export and has dated mobile formatting."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "pass",
+          "evidence": "Core web reports and reference articles are 100% free (supported by display ads and optional PDF shop)."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "pass",
+          "evidence": "No recurring subscription funnel; optional reports are flat one-time purchases."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Does not require account creation to run calculations; publishes web privacy policy."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/cafe-astrology"
+    },
+    {
+      "slug": "destinyseek",
+      "name": "DestinySeek",
+      "hostname": "destinyseek.com",
+      "category": "BaZi & Four Pillars",
+      "ownership": "third-party",
+      "parentCompany": "DestinySeek",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free natal overview + paid report unlocks",
+      "aiMode": "AI-Assisted",
+      "lastVerified": "2026-11-30",
+      "checksPassed": 5,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "True Solar Time supported",
+        "status": "undisclosed",
+        "evidence": "Does not prominently expose longitude-based True Solar Time toggle on basic inputs."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Applies Chinese solar-term calendar conversion for BaZi pillar calculation."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "undisclosed",
+          "evidence": "Does not prominently expose longitude-based True Solar Time toggle on basic inputs."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "undisclosed",
+          "evidence": "Early vs. Late Zi day-pillar boundary rule is not explicitly documented."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "Identifies BaZi, I Ching, and Zi Wei frameworks in product modules."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "undisclosed",
+          "evidence": "Historical 1988 China DST boundary handling not publicly documented."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Initial chart overview available before upgrading to paid interpretations."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free preview vs. paid report packages disclosed on checkout screen."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes standard website privacy terms."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/destinyseek"
+    },
+    {
+      "slug": "tarot-com",
+      "name": "Tarot.com",
+      "hostname": "tarot.com",
+      "category": "AI Tarot Readers",
+      "ownership": "third-party",
+      "parentCompany": "Tarot.com (Independent)",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free daily draws + premium spreads $4.95–$24.95",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-11-29",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Clean ad-free reading UI",
+        "status": "fail",
+        "evidence": "Heavy display ad density and frequent promotional upsell modules around free spreads."
+      },
+      "checks": [
+        {
+          "shortLabel": "Full 78-card deck",
+          "status": "pass",
+          "evidence": "Covers full 78-card Rider-Waite-Smith deck plus dozens of specialty decks."
+        },
+        {
+          "shortLabel": "Upright & reversed toggle",
+          "status": "pass",
+          "evidence": "Includes upright and reversed interpretations across main decks."
+        },
+        {
+          "shortLabel": "No mandatory login",
+          "status": "pass",
+          "evidence": "Free daily card draws and card meanings accessible without login."
+        },
+        {
+          "shortLabel": "AI vs. human disclosed",
+          "status": "pass",
+          "evidence": "Uses curated human-authored reading libraries rather than unlabeled AI chat."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Separates free teaser draws from paid individual reports and subscription plans."
+        },
+        {
+          "shortLabel": "Clean ad-free reading UI",
+          "status": "fail",
+          "evidence": "Heavy display ad density and frequent promotional upsell modules around free spreads."
+        },
+        {
+          "shortLabel": "Reading journal saved",
+          "status": "fail",
+          "evidence": "Saved readings require paid/registered account without open journal export."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes CCPA/GDPR privacy policy and opt-out controls."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/tarot-com"
+    },
+    {
+      "slug": "bazi-calculator",
+      "name": "BaZi Calculator",
+      "hostname": "bazi-calculator.com",
+      "category": "BaZi & Four Pillars",
+      "ownership": "third-party",
+      "parentCompany": "BaZi Calculator (Independent)",
+      "pricingModel": "Free",
+      "pricingSummary": "100% Free classical Four Pillars chart plotter",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-01",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Privacy policy clear",
+        "status": "undisclosed",
+        "evidence": "Minimal utility site with brief privacy documentation (no account storage required)."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Uses astronomical 24 Jieqi transitions for Four Pillars and 10-year Luck Pillars."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "pass",
+          "evidence": "Includes birthplace longitude True Solar Time adjustment option."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "pass",
+          "evidence": "Provides clear late-Zi hour handling for technical practitioners."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "Clearly presents classical Four Pillars, Hidden Stems, Ten Gods, and Symbolic Stars."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "pass",
+          "evidence": "Consistent pillar output on solar-term transitions with manual timezone verification."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "100% browser-based chart calculation with zero registration required."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Completely free technical chart plotter with no hidden paywalls."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "undisclosed",
+          "evidence": "Minimal utility site with brief privacy documentation (no account storage required)."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/bazi-calculator"
+    },
+    {
+      "slug": "feng-shui-web",
+      "name": "Feng Shui Web",
+      "hostname": "fengshuiweb.co.uk",
+      "category": "Feng Shui & Space",
+      "ownership": "third-party",
+      "parentCompany": "Feng Shui Web (Independent)",
+      "pricingModel": "Free",
+      "pricingSummary": "Free Kua, Bagua & Flying Star calculators",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-11-28",
+      "checksPassed": 6,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "True Solar Time supported",
+        "status": "undisclosed",
+        "evidence": "Focuses on annual/spatial Kua and Flying Stars rather than birth-hour solar correction."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Uses Li Chun solar-term year cutoff for Kua number and annual Flying Star charts."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "undisclosed",
+          "evidence": "Focuses on annual/spatial Kua and Flying Stars rather than birth-hour solar correction."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "undisclosed",
+          "evidence": "Not applicable to Kua/Flying Star calculators; birth-hour calculators not primary focus."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "Clearly explains Eight Mansions (Ba Zhai) Kua and Xuan Kong Flying Star formulas."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "pass",
+          "evidence": "Correctly warns users born between Jan 1 and Feb 4 about the Li Chun cutoff."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "All Kua and Flying Star calculators run directly in browser with no signup."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free reference tools clearly separated from optional consulting services."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes website privacy policy; calculators require no personal login."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/feng-shui-web"
+    },
+    {
+      "slug": "tarotoo",
+      "name": "Tarotoo",
+      "hostname": "tarotoo.com",
+      "category": "AI Tarot Readers",
+      "ownership": "third-party",
+      "parentCompany": "Tarotoo",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free 3-card spreads + paid AI chat depth",
+      "aiMode": "AI-Native",
+      "lastVerified": "2026-12-06",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Reading journal saved",
+        "status": "fail",
+        "evidence": "Session-focused web reader without long-term structured exportable tarot journal."
+      },
+      "checks": [
+        {
+          "shortLabel": "Full 78-card deck",
+          "status": "pass",
+          "evidence": "Uses full 78-card Rider-Waite-Smith deck (also publishes open-source 78-card dataset)."
+        },
+        {
+          "shortLabel": "Upright & reversed toggle",
+          "status": "pass",
+          "evidence": "Supports upright and reversed card readings inside interactive spreads."
+        },
+        {
+          "shortLabel": "No mandatory login",
+          "status": "pass",
+          "evidence": "Browser tarot spread and instant AI reading work immediately without mandatory signup."
+        },
+        {
+          "shortLabel": "AI vs. human disclosed",
+          "status": "pass",
+          "evidence": "Explicitly labels its interactive follow-up reader as AI-powered."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free web spreads available upfront; extended AI chat limits are clearly shown."
+        },
+        {
+          "shortLabel": "Clean ad-free reading UI",
+          "status": "pass",
+          "evidence": "Modern, clean card-drawing interface without spammy pop-ups."
+        },
+        {
+          "shortLabel": "Reading journal saved",
+          "status": "fail",
+          "evidence": "Session-focused web reader without long-term structured exportable tarot journal."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Publishes standard privacy policy for web/app reading queries."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/tarotoo"
+    },
+    {
+      "slug": "hint",
+      "name": "Hint",
+      "hostname": "hint.app",
+      "category": "AI Astrology & Birth Charts",
+      "ownership": "third-party",
+      "parentCompany": "Hint (Independent)",
+      "pricingModel": "Paid",
+      "pricingSummary": "Intro trial + subscription (~$19–$29/mo)",
+      "aiMode": "AI-Assisted",
+      "lastVerified": "2026-12-02",
+      "checksPassed": 2,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "3+ house systems",
+        "status": "fail",
+        "evidence": "Does not allow switching between Placidus, Whole Sign, or technical house systems."
+      },
+      "checks": [
+        {
+          "shortLabel": "Ephemeris source disclosed",
+          "status": "undisclosed",
+          "evidence": "Consumer onboarding app does not publicly document its astronomical ephemeris engine."
+        },
+        {
+          "shortLabel": "3+ house systems",
+          "status": "fail",
+          "evidence": "Does not allow switching between Placidus, Whole Sign, or technical house systems."
+        },
+        {
+          "shortLabel": "Historical DST accurate",
+          "status": "pass",
+          "evidence": "Handles city/timezone input automatically during onboarding."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "fail",
+          "evidence": "Requires completing multi-step quiz, email capture, and paid trial before full results."
+        },
+        {
+          "shortLabel": "Exportable chart data",
+          "status": "fail",
+          "evidence": "No downloadable chart wheel or raw astronomical export."
+        },
+        {
+          "shortLabel": "Free vs. paid clear",
+          "status": "fail",
+          "evidence": "Paywall appears only at the end of a lengthy onboarding quiz funnel."
+        },
+        {
+          "shortLabel": "No dark auto-renew funnel",
+          "status": "fail",
+          "evidence": "Web trial converts to recurring subscription billing unless actively cancelled before renewal."
+        },
+        {
+          "shortLabel": "Birth-data privacy clear",
+          "status": "pass",
+          "evidence": "Publishes privacy policy with email support path for data deletion."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/hint"
+    },
+    {
+      "slug": "chinese-metasoft",
+      "name": "Chinese Metasoft",
+      "hostname": "chinesemetasoft.com",
+      "category": "BaZi & Four Pillars",
+      "ownership": "third-party",
+      "parentCompany": "Chinese Metasoft",
+      "pricingModel": "Freemium",
+      "pricingSummary": "Free BaZi/Qimen/Feng Shui calculators + Pro software tiers",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-05",
+      "checksPassed": 7,
+      "checksTotal": 8,
+      "highlightGap": {
+        "shortLabel": "Privacy policy clear",
+        "status": "undisclosed",
+        "evidence": "Older practitioner web interface with minimal privacy documentation (anonymous plotting supported)."
+      },
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Exact minute-level 24 Jieqi solar-term calculation across BaZi and Qimen modules."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "pass",
+          "evidence": "Built-in city coordinates and True Solar Time toggle for practitioners."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "pass",
+          "evidence": "Explicitly exposes Early/Late Zi hour settings for classical verification."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "Documents classical BaZi, Qimen Dunjia, Xuan Kong Flying Stars, and Zi Wei conventions."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "pass",
+          "evidence": "Handles historical DST and Li Chun transitions reliably when timezone/DST options are verified."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Core BaZi, Qimen, and Flying Star plotters run free in browser without mandatory registration."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "Free calculators clearly separated from optional Pro practitioner subscription."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "undisclosed",
+          "evidence": "Older practitioner web interface with minimal privacy documentation (anonymous plotting supported)."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/chinese-metasoft"
+    },
+    {
+      "slug": "iztro",
+      "name": "iztro",
+      "hostname": "iztro.com",
+      "category": "Zi Wei Dou Shu",
+      "ownership": "third-party",
+      "parentCompany": "SylarLong (MIT Open Source)",
+      "pricingModel": "Free",
+      "pricingSummary": "100% Free & open-source (MIT) Zi Wei Dou Shu engine",
+      "aiMode": "Traditional",
+      "lastVerified": "2026-12-07",
+      "checksPassed": 8,
+      "checksTotal": 8,
+      "checks": [
+        {
+          "shortLabel": "Exact 24 Jieqi boundaries",
+          "status": "pass",
+          "evidence": "Open-source calendar module computes exact lunar/solar-term conversions inspectable on GitHub."
+        },
+        {
+          "shortLabel": "True Solar Time supported",
+          "status": "pass",
+          "evidence": "Supports solar-time input adjustments and auditable TypeScript time-pillar routines."
+        },
+        {
+          "shortLabel": "Zi-hour rule documented",
+          "status": "pass",
+          "evidence": "Explicitly configurable Early/Late Zi hour boundary option in both library API and web app."
+        },
+        {
+          "shortLabel": "Method / school disclosed",
+          "status": "pass",
+          "evidence": "100% open-source MIT codebase documenting San He / Zhongzhou Zi Wei star placement rules."
+        },
+        {
+          "shortLabel": "Passes boundary test cases",
+          "status": "pass",
+          "evidence": "Public automated unit test suite verifies leap months, solar boundaries, and Zi-hour edge cases."
+        },
+        {
+          "shortLabel": "No signup for chart",
+          "status": "pass",
+          "evidence": "Free web astrolabe and npm package require zero account creation."
+        },
+        {
+          "shortLabel": "Pricing shown upfront",
+          "status": "pass",
+          "evidence": "100% free and MIT open source — zero hidden paywalls or subscriptions."
+        },
+        {
+          "shortLabel": "Privacy policy clear",
+          "status": "pass",
+          "evidence": "Client-side local computation means birth data does not need to leave your browser."
+        }
+      ],
+      "auditUrl": "https://arcanascore.com/item/iztro"
+    }
+  ],
+  "skills": [
+    {
+      "slug": "arcanascore-finder",
+      "name": "ArcanaScore Finder (Meta-Skill)",
+      "repo": "arcanascore/awesome-astrology-skills",
+      "repoUrl": "https://github.com/arcanascore/awesome-astrology-skills/tree/main/skills/arcanascore-finder",
+      "kind": "Agent Skill",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "maintained-by-author",
+      "deterministicEngine": true,
+      "engineSummary": "Reads live canonical /llms-full.txt index; routes calculation requests to deterministic MCP servers instead of LLM guesswork",
+      "language": "Markdown",
+      "githubStars": 0,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "installCommand": "npx skills add arcanascore/awesome-astrology-skills --skill arcanascore-finder",
+      "specUrl": "https://arcanascore.com/skills/arcanascore-finder"
+    },
+    {
+      "slug": "iztro",
+      "name": "iztro (紫微斗数 Open-Source Engine)",
+      "repo": "SylarLong/iztro",
+      "repoUrl": "https://github.com/SylarLong/iztro",
+      "kind": "Open-Source Engine",
+      "traditionGroup": "Ephemeris & Engines",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Deterministic TypeScript Zi Wei Dou Shu 12-Palace, Four Transformations & horoscopic engine",
+      "language": "TypeScript",
+      "githubStars": 4528,
+      "clients": [
+        "Node.js",
+        "TypeScript",
+        "MCP Backends",
+        "Agent Skills"
+      ],
+      "installCommand": "npm install iztro",
+      "specUrl": "https://arcanascore.com/skills/iztro"
+    },
+    {
+      "slug": "jinchenma94-bazi-skill",
+      "name": "BaZi Skill (穷通宝鉴 / 滴天髓)",
+      "repo": "jinchenma94/bazi-skill",
+      "repoUrl": "https://github.com/jinchenma94/bazi-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python Four Pillars, Jieqi solar-term & Da Yun Luck Pillar calculator with classical canon references",
+      "language": "Python",
+      "githubStars": 4385,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "installCommand": "npx skills add jinchenma94/bazi-skill",
+      "specUrl": "https://arcanascore.com/skills/jinchenma94-bazi-skill"
+    },
+    {
+      "slug": "xalen-ephemeris",
+      "name": "Xalen Ephemeris",
+      "repo": "vedika-io/xalen-ephemeris",
+      "repoUrl": "https://github.com/vedika-io/xalen-ephemeris",
+      "kind": "Open-Source Engine",
+      "traditionGroup": "Ephemeris & Engines",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Rust high-precision astronomical planetary ephemeris engine (WASM / native ready)",
+      "language": "Rust",
+      "githubStars": 832,
+      "clients": [
+        "Rust",
+        "WASM",
+        "MCP Backends"
+      ],
+      "installCommand": "git clone https://github.com/vedika-io/xalen-ephemeris.git",
+      "specUrl": "https://arcanascore.com/skills/xalen-ephemeris"
+    },
+    {
+      "slug": "kerykeion",
+      "name": "Kerykeion",
+      "repo": "g-battaglia/kerykeion",
+      "repoUrl": "https://github.com/g-battaglia/kerykeion",
+      "kind": "Open-Source Engine",
+      "traditionGroup": "Ephemeris & Engines",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python Swiss Ephemeris natal, transit, synastry & SVG chart wheel engine",
+      "language": "Python",
+      "githubStars": 744,
+      "clients": [
+        "Python",
+        "FastMCP",
+        "Agent Skills"
+      ],
+      "installCommand": "pip install kerykeion",
+      "specUrl": "https://arcanascore.com/skills/kerykeion"
+    },
+    {
+      "slug": "vedastro",
+      "name": "VedAstro",
+      "repo": "VedAstro/VedAstro",
+      "repoUrl": "https://github.com/VedAstro/VedAstro",
+      "kind": "Open-Source Engine",
+      "traditionGroup": "Ephemeris & Engines",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Open-source Swiss-Ephemeris-backed C# Vedic Jyotish calculation & API engine",
+      "language": "C#",
+      "githubStars": 693,
+      "clients": [
+        ".NET",
+        "REST API",
+        "MCP Backends"
+      ],
+      "installCommand": "git clone https://github.com/VedAstro/VedAstro.git",
+      "specUrl": "https://arcanascore.com/skills/vedastro"
+    },
+    {
+      "slug": "mingyu",
+      "name": "Mingyu (命语)",
+      "repo": "Brhiza/mingyu",
+      "repoUrl": "https://github.com/Brhiza/mingyu",
+      "kind": "Skill + MCP",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript deterministic calculation suite spanning 48 classical Eastern & Western chart modules",
+      "language": "TypeScript",
+      "githubStars": 630,
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor",
+        "Codex CLI"
+      ],
+      "installCommand": "npx skills add Brhiza/mingyu",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"mingyu\": {\n      \"url\": \"https://sydf.cc/mcp?mode=router\"\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/mingyu"
+    },
+    {
+      "slug": "horosa-skill",
+      "name": "Horosa Skill",
+      "repo": "Horace-Maxwell/horosa-skill",
+      "repoUrl": "https://github.com/Horace-Maxwell/horosa-skill",
+      "kind": "Skill + MCP",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python ephemeris + evidence-card verification pipeline across 119 structured interpretive rules",
+      "language": "Python",
+      "githubStars": 619,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "installCommand": "git clone https://github.com/Horace-Maxwell/horosa-skill.git",
+      "specUrl": "https://arcanascore.com/skills/horosa-skill"
+    },
+    {
+      "slug": "daman-tarot-skill",
+      "name": "Tarot Skill (draw.py Anti-Hallucination)",
+      "repo": "daman-ovo-0404/tarot-skill",
+      "repoUrl": "https://github.com/daman-ovo-0404/tarot-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Tarot & Oracle",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python draw.py true RNG 78-card Rider-Waite-Smith shuffler + upright/reversed state generator",
+      "language": "Python",
+      "githubStars": 538,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "installCommand": "npx skills add daman-ovo-0404/tarot-skill",
+      "specUrl": "https://arcanascore.com/skills/daman-tarot-skill"
+    },
+    {
+      "slug": "meihua-yishu",
+      "name": "Meihua Yishu Skill (梅花易数)",
+      "repo": "muyen/meihua-yishu",
+      "repoUrl": "https://github.com/muyen/meihua-yishu",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python trigram & moving-line calculator (time-based and number-based casting)",
+      "language": "Python",
+      "githubStars": 220,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add muyen/meihua-yishu",
+      "specUrl": "https://arcanascore.com/skills/meihua-yishu"
+    },
+    {
+      "slug": "bazi-ziwei-skills",
+      "name": "BaZi & Zi Wei Skills",
+      "repo": "dzcmemory-web/bazi-ziwei-skills",
+      "repoUrl": "https://github.com/dzcmemory-web/bazi-ziwei-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript wrapper around iztro (Zi Wei Dou Shu) and mingpan (BaZi) deterministic engines",
+      "language": "TypeScript",
+      "githubStars": 150,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add dzcmemory-web/bazi-ziwei-skills",
+      "specUrl": "https://arcanascore.com/skills/bazi-ziwei-skills"
+    },
+    {
+      "slug": "mingli-skills",
+      "name": "Mingli Skills",
+      "repo": "weizeW/mingli-skills",
+      "repoUrl": "https://github.com/weizeW/mingli-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Local Python lunar/solar-term chart generators paired with modular SKILL.md prompts",
+      "language": "Python",
+      "githubStars": 114,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add weizeW/mingli-skills",
+      "specUrl": "https://arcanascore.com/skills/mingli-skills"
+    },
+    {
+      "slug": "xuemian168-bazi-skill",
+      "name": "BaZi Skill (xuemian168)",
+      "repo": "xuemian168/bazi-skill",
+      "repoUrl": "https://github.com/xuemian168/bazi-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python lunar/solar calendar and Four Pillars + Shen Sha computation scripts",
+      "language": "Python",
+      "githubStars": 84,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add xuemian168/bazi-skill",
+      "specUrl": "https://arcanascore.com/skills/xuemian168-bazi-skill"
+    },
+    {
+      "slug": "fortune-telling-skills",
+      "name": "Fortune Telling Skills",
+      "repo": "eamanc-lab/fortune-telling-skills",
+      "repoUrl": "https://github.com/eamanc-lab/fortune-telling-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Deterministic helper scripts combined with structured MEMORY.md reading history",
+      "language": "Python",
+      "githubStars": 30,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add eamanc-lab/fortune-telling-skills",
+      "specUrl": "https://arcanascore.com/skills/fortune-telling-skills"
+    },
+    {
+      "slug": "aryaminus-astro",
+      "name": "Aryaminus Astro",
+      "repo": "aryaminus/astro",
+      "repoUrl": "https://github.com/aryaminus/astro",
+      "kind": "Skill + MCP",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python astronomical ephemeris backend exposed to AI coding and chat agents",
+      "language": "Python",
+      "githubStars": 21,
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/aryaminus/astro.git",
+      "specUrl": "https://arcanascore.com/skills/aryaminus-astro"
+    },
+    {
+      "slug": "fzlzjerry-tarot-mcp",
+      "name": "Tarot MCP (fzlzjerry)",
+      "repo": "fzlzjerry/tarot-mcp",
+      "repoUrl": "https://github.com/fzlzjerry/tarot-mcp",
+      "kind": "MCP Server",
+      "traditionGroup": "Tarot & Oracle",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript cryptographic 78-card shuffle & spread engine over Model Context Protocol",
+      "language": "TypeScript",
+      "githubStars": 15,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/fzlzjerry/tarot-mcp.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"tarot\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"./tarot-mcp/dist/index.js\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/fzlzjerry-tarot-mcp"
+    },
+    {
+      "slug": "tarotoo-tarot-dataset",
+      "name": "Tarotoo 78-Card Open Dataset",
+      "repo": "Tarotoo-com/tarotoo-tarot-dataset",
+      "repoUrl": "https://github.com/Tarotoo-com/tarotoo-tarot-dataset",
+      "kind": "Open-Source Engine",
+      "traditionGroup": "Ephemeris & Engines",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Structured 78-card JSON/CSV canonical Rider-Waite-Smith reference dataset",
+      "language": "Python",
+      "githubStars": 14,
+      "clients": [
+        "JSON / CSV",
+        "Python",
+        "TypeScript",
+        "MCP Backends"
+      ],
+      "installCommand": "git clone https://github.com/Tarotoo-com/tarotoo-tarot-dataset.git",
+      "specUrl": "https://arcanascore.com/skills/tarotoo-tarot-dataset"
+    },
+    {
+      "slug": "xuanxue-skills",
+      "name": "Xuanxue Skills",
+      "repo": "konglong87/xuanxue-skills",
+      "repoUrl": "https://github.com/konglong87/xuanxue-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Node.js JavaScript lunar/Ganzhi calendar utilities bundled with skill playbooks",
+      "language": "JavaScript",
+      "githubStars": 4,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add konglong87/xuanxue-skills",
+      "specUrl": "https://arcanascore.com/skills/xuanxue-skills"
+    },
+    {
+      "slug": "adityarya24-astro-skill",
+      "name": "Astro Skill (Vedic & Western)",
+      "repo": "adityarya24/astro-skill",
+      "repoUrl": "https://github.com/adityarya24/astro-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Western & Vedic Astrology",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python astronomical calculator supporting sidereal Vedic and natal placements",
+      "language": "Python",
+      "githubStars": 3,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/adityarya24/astro-skill.git",
+      "specUrl": "https://arcanascore.com/skills/adityarya24-astro-skill"
+    },
+    {
+      "slug": "gokimedia-tarot-mcp-server",
+      "name": "Gokimedia Tarot MCP Server",
+      "repo": "gokimedia/tarot-mcp-server",
+      "repoUrl": "https://github.com/gokimedia/tarot-mcp-server",
+      "kind": "MCP Server",
+      "traditionGroup": "Tarot & Oracle",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript MCP card-draw server with curated 78-card spread and archetype tables",
+      "language": "TypeScript",
+      "githubStars": 3,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/gokimedia/tarot-mcp-server.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"gokimedia-tarot\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"./tarot-mcp-server/dist/index.js\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/gokimedia-tarot-mcp-server"
+    },
+    {
+      "slug": "coaixy-xuanxue-skill",
+      "name": "Coaixy Xuanxue Skill",
+      "repo": "Coaixy/xuanxue-skill",
+      "repoUrl": "https://github.com/Coaixy/xuanxue-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "third-party",
+      "deterministicEngine": false,
+      "engineSummary": "Prompt-Only SKILL.md methodology (pair with a deterministic calculator MCP for exact chart math)",
+      "language": "Markdown",
+      "githubStars": 3,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add Coaixy/xuanxue-skill",
+      "specUrl": "https://arcanascore.com/skills/coaixy-xuanxue-skill"
+    },
+    {
+      "slug": "chinese-astrology-skill",
+      "name": "Chinese Astrology Skill",
+      "repo": "xlw-pro/chinese-astrology-skill",
+      "repoUrl": "https://github.com/xlw-pro/chinese-astrology-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "maintained-by-author",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript True Solar Time & 24 Jieqi solar-term Four Pillars calculation scripts",
+      "language": "TypeScript",
+      "githubStars": 2,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "installCommand": "npx skills add xlw-pro/chinese-astrology-skill",
+      "specUrl": "https://arcanascore.com/skills/chinese-astrology-skill"
+    },
+    {
+      "slug": "nutdnuy-astrology-skills",
+      "name": "Astrology Skills",
+      "repo": "nutdnuy/astrology-skills",
+      "repoUrl": "https://github.com/nutdnuy/astrology-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Western & Vedic Astrology",
+      "ownership": "third-party",
+      "deterministicEngine": false,
+      "engineSummary": "Prompt-Only SKILL.md interpretive framework (pair with an ephemeris MCP for exact planetary degrees)",
+      "language": "Markdown",
+      "githubStars": 2,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add nutdnuy/astrology-skills",
+      "specUrl": "https://arcanascore.com/skills/nutdnuy-astrology-skills"
+    },
+    {
+      "slug": "sidtheone-tarot-skills",
+      "name": "Tarot Archetype Slash-Skills",
+      "repo": "sidtheone/tarot-skills",
+      "repoUrl": "https://github.com/sidtheone/tarot-skills",
+      "kind": "Agent Skill",
+      "traditionGroup": "Tarot & Oracle",
+      "ownership": "third-party",
+      "deterministicEngine": false,
+      "engineSummary": "Prompt-Only Major Arcana slash-command thinking lenses (no external RNG shuffler)",
+      "language": "HTML",
+      "githubStars": 2,
+      "clients": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/sidtheone/tarot-skills.git",
+      "specUrl": "https://arcanascore.com/skills/sidtheone-tarot-skills"
+    },
+    {
+      "slug": "auseklis",
+      "name": "Auseklis Ephemeris MCP",
+      "repo": "igmizo/auseklis",
+      "repoUrl": "https://github.com/igmizo/auseklis",
+      "kind": "MCP Server",
+      "traditionGroup": "Western & Vedic Astrology",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript real astronomical ephemeris & house calculation MCP server (MIT license)",
+      "language": "TypeScript",
+      "githubStars": 1,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/igmizo/auseklis.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"auseklis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"auseklis\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/auseklis"
+    },
+    {
+      "slug": "metaphysics-synthesis-skill",
+      "name": "Metaphysics Synthesis Skill",
+      "repo": "lizecheng2021-maker/metaphysics-synthesis-skill",
+      "repoUrl": "https://github.com/lizecheng2021-maker/metaphysics-synthesis-skill",
+      "kind": "Agent Skill",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Python multi-system script helpers paired with cross-tradition synthesis templates",
+      "language": "Python",
+      "githubStars": 1,
+      "clients": [
+        "Claude Code",
+        "Codex CLI",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/lizecheng2021-maker/metaphysics-synthesis-skill.git",
+      "specUrl": "https://arcanascore.com/skills/metaphysics-synthesis-skill"
+    },
+    {
+      "slug": "nyan-parlor-mcp",
+      "name": "Nyan Parlor MCP",
+      "repo": "nyan-parlor/nyan-parlor-mcp",
+      "repoUrl": "https://github.com/nyan-parlor/nyan-parlor-mcp",
+      "kind": "MCP Server",
+      "traditionGroup": "Multi-Tradition",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "Node.js cryptographic RNG for Tarot/I Ching plus deterministic solar-term BaZi calculator",
+      "language": "JavaScript",
+      "githubStars": 1,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "npx -y nyan-parlor-mcp",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"nyan-parlor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"nyan-parlor-mcp\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/nyan-parlor-mcp"
+    },
+    {
+      "slug": "astral-mcp",
+      "name": "Astral MCP",
+      "repo": "davidmosiah/astral-mcp",
+      "repoUrl": "https://github.com/davidmosiah/astral-mcp",
+      "kind": "MCP Server",
+      "traditionGroup": "Western & Vedic Astrology",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript natal, transit & synastry astronomical calculation MCP server",
+      "language": "TypeScript",
+      "githubStars": 0,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/davidmosiah/astral-mcp.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"astral\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"./astral-mcp/dist/index.js\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/astral-mcp"
+    },
+    {
+      "slug": "gokimedia-claude-skill-tarot",
+      "name": "Claude Skill Tarot (gokimedia)",
+      "repo": "gokimedia/claude-skill-tarot",
+      "repoUrl": "https://github.com/gokimedia/claude-skill-tarot",
+      "kind": "Agent Skill",
+      "traditionGroup": "Tarot & Oracle",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "JavaScript local 78-card deck draw helper paired with Claude SKILL.md spread instructions",
+      "language": "JavaScript",
+      "githubStars": 0,
+      "clients": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "npx skills add gokimedia/claude-skill-tarot",
+      "specUrl": "https://arcanascore.com/skills/gokimedia-claude-skill-tarot"
+    },
+    {
+      "slug": "qimenmind-mcp",
+      "name": "QimenMind MCP",
+      "repo": "xlw-pro/qimenmind-mcp",
+      "repoUrl": "https://github.com/xlw-pro/qimenmind-mcp",
+      "kind": "MCP Server",
+      "traditionGroup": "Chinese Metaphysics",
+      "ownership": "maintained-by-author",
+      "deterministicEngine": true,
+      "engineSummary": "Deterministic Qimen Dunjia 9-Palace Ju, Doors, Stars & Deities MCP engine",
+      "language": "TypeScript",
+      "githubStars": 0,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor",
+        "Codex CLI"
+      ],
+      "installCommand": "git clone https://github.com/xlw-pro/qimenmind-mcp.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"qimenmind\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"qimenmind-mcp\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/qimenmind-mcp"
+    },
+    {
+      "slug": "veda-lumina-mcp",
+      "name": "Veda-Lumina MCP Server",
+      "repo": "Veda-Lumina/mcp-server",
+      "repoUrl": "https://github.com/Veda-Lumina/mcp-server",
+      "kind": "MCP Server",
+      "traditionGroup": "Western & Vedic Astrology",
+      "ownership": "third-party",
+      "deterministicEngine": true,
+      "engineSummary": "TypeScript Vedic sidereal calculation MCP server (ayanamsa, nakshatras, dashas)",
+      "language": "TypeScript",
+      "githubStars": 0,
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor"
+      ],
+      "installCommand": "git clone https://github.com/Veda-Lumina/mcp-server.git",
+      "mcpConfigSnippet": "{\n  \"mcpServers\": {\n    \"veda-lumina\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"./mcp-server/dist/index.js\"\n      ]\n    }\n  }\n}",
+      "specUrl": "https://arcanascore.com/skills/veda-lumina-mcp"
+    }
+  ]
+}
