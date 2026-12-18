@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.arcanascore-dev/arcanascore-mcp",
+  "title": "ArcanaScore — Astrology, Tarot & BaZi Skills and Transparency Audits",
+  "description": "Offline read-only MCP server to search 31+ open-source deterministic Astrology, Tarot & BaZi Agent Skills/MCPs and query 8-point verifiable transparency audits across 30 platforms.",
+  "websiteUrl": "https://arcanascore.com/skills",
+  "repository": {
+    "url": "https://github.com/arcanascore-dev/arcanascore-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@arcanascore/mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

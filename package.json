@@ -1,0 +1,54 @@
+{
+  "name": "@arcanascore/mcp-server",
+  "version": "1.0.0",
+  "mcpName": "io.github.arcanascore-dev/arcanascore-mcp",
+  "description": "Offline read-only MCP server for ArcanaScore: search 31+ open-source deterministic Astrology, Tarot & BaZi Agent Skills/MCPs and query 8-point verifiable transparency audits across 30 platforms.",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "ArcanaScore Editorial",
+    "email": "hello@arcanascore.com",
+    "url": "https://arcanascore.com"
+  },
+  "homepage": "https://arcanascore.com/skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arcanascore-dev/arcanascore-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arcanascore-dev/arcanascore-mcp/issues",
+    "email": "hello@arcanascore.com"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "astrology",
+    "tarot",
+    "bazi",
+    "swiss-ephemeris",
+    "agent-skills",
+    "transparency-audit",
+    "arcanascore"
+  ],
+  "bin": {
+    "arcanascore-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": ["dist", "data/catalog.json", "server.json", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
