@@ -1,5 +1,7 @@
 # `@arcanascore/mcp-server`
 
+[![arcanascore-mcp MCP server](https://glama.ai/mcp/servers/arcanascore-dev/arcanascore-mcp/badges/score.svg)](https://glama.ai/mcp/servers/arcanascore-dev/arcanascore-mcp)
+
 Offline, zero-API-key, read-only **Model Context Protocol (MCP)** server by [ArcanaScore](https://arcanascore.com).
 
 Gives Claude Desktop, Claude Code, Cursor, Windsurf, Codex CLI, and any MCP-compatible AI agent instant structured access to:
