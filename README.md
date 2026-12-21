@@ -1,5 +1,7 @@
 # `@arcanascore/mcp-server`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arcanascore-dev-arcanascore-mcp-c1a90485/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arcanascore-dev-arcanascore-mcp-c1a90485)
+
 [![arcanascore-mcp MCP server](https://glama.ai/mcp/servers/arcanascore-dev/arcanascore-mcp/badges/score.svg)](https://glama.ai/mcp/servers/arcanascore-dev/arcanascore-mcp)
 
 Offline, zero-API-key, read-only **Model Context Protocol (MCP)** server by [ArcanaScore](https://arcanascore.com).
